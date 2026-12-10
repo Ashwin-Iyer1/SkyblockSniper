@@ -2,8 +2,6 @@
 
 A read-only auction-analysis fork of [csjh/SkyblockSniper](https://github.com/csjh/SkyblockSniper), with the original GPL-3.0 license retained. This fork replaces the import-time polling loop with complete-snapshot validation, deterministic comparison and an evidence viewer. It does not purchase items, issue game commands, copy to the clipboard or send notifications.
 
-![Snapshot Review](docs/snapshot-review.png)
-
 ## Run the offline demo
 
 Python 3.10+; the fixture and analysis use only the standard library:
